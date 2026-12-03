@@ -6,6 +6,13 @@
 
 PythonDottedPointCloudWalkTerminal is a single Python script that turns a terminal into a point-cloud scan of a forest track. The camera walks the path, the world ahead winds into a spiral and unwinds, then the view cuts to a tunnel with light at the end and a raised view from the verge. Every cell is a 24-bit coloured character. It is the terminal twin of the ThreeJSDottedPointCloudWalk three.js page and needs nothing beyond the Python standard library.
 
+## Screenshots
+
+![PythonDottedPointCloudWalkTerminal screenshot 1](screenshots/screenshot-1.jpg)
+![PythonDottedPointCloudWalkTerminal screenshot 2](screenshots/screenshot-2.jpg)
+![PythonDottedPointCloudWalkTerminal screenshot 3](screenshots/screenshot-3.jpg)
+![PythonDottedPointCloudWalkTerminal screenshot 4](screenshots/screenshot-4.jpg)
+
 ## Overview
 
 The forest comes from the same seeded generator as the three.js page, so both show the same trees, bushes and path; the terminal version only scatters fewer points over it (about 53,000 instead of 3 million). Each frame projects the points near the camera into the character grid, adds up their brightness per cell and picks a character from ` .·:•*` by how dense the cell is; the colour comes from the nearest point. Scan rays are drawn as short lines and stars sit at infinity. The vortex twists every point around the line from the camera to a spot 30 m ahead, more the further away it is, so the ground at your feet stays still. One loop takes 22 seconds: walk 13 s, tunnel 4.5 s, verge 4.5 s. A readout on the top row shows the shot, the time, the twist and how many points were drawn; the keys are on the bottom row.
