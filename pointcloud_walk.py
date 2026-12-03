@@ -7,7 +7,7 @@ walks the path; periodically the world twists into a vortex and unwinds; hard
 cuts to a tunnel push-in and a raised verge view, then the cycle repeats.
 
 The forest layout uses the same seeded generator as the three.js page
-(ThreeJS/DottedPointCloudWalk/index.html), so both versions show the same
+(ThreeJS/ThreeJSDottedPointCloudWalk/index.html), so both versions show the same
 trees, bushes and path. Only the number of
 points scattered over that layout differs.
 

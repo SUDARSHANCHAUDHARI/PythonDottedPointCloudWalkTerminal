@@ -1,10 +1,10 @@
-# DottedPointCloudWalkTerminal
+# PythonDottedPointCloudWalkTerminal
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-black)
 
 > A walk down a forest path that looks 3D-scanned, drawn as grey-white and green dots in your terminal, where the far end of the path twists into a vortex and lets go.
 
-DottedPointCloudWalk is a single Python script that turns a terminal into a point-cloud scan of a forest track. The camera walks the path, the world ahead winds into a spiral and unwinds, then the view cuts to a tunnel with light at the end and a raised view from the verge. Every cell is a 24-bit coloured character. It is the terminal twin of the DottedPointCloudWalk three.js page and needs nothing beyond the Python standard library.
+PythonDottedPointCloudWalkTerminal is a single Python script that turns a terminal into a point-cloud scan of a forest track. The camera walks the path, the world ahead winds into a spiral and unwinds, then the view cuts to a tunnel with light at the end and a raised view from the verge. Every cell is a 24-bit coloured character. It is the terminal twin of the ThreeJSDottedPointCloudWalk three.js page and needs nothing beyond the Python standard library.
 
 ## Overview
 
@@ -24,8 +24,8 @@ The forest comes from the same seeded generator as the three.js page, so both sh
 ## Usage
 
 ```sh
-git clone https://github.com/SUDARSHANCHAUDHARI/DottedPointCloudWalkTerminal.git
-cd DottedPointCloudWalkTerminal
+git clone https://github.com/SUDARSHANCHAUDHARI/PythonDottedPointCloudWalkTerminal.git
+cd PythonDottedPointCloudWalkTerminal
 ```
 
 ```sh

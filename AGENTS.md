@@ -1,8 +1,8 @@
-# DottedPointCloudWalkTerminal Repository Instructions
+# PythonDottedPointCloudWalkTerminal Repository Instructions
 
 ## Scope
 
-DottedPointCloudWalk is a single Python script, `pointcloud_walk.py`, that draws the point-cloud forest walk in a terminal with 24-bit ANSI colour. It uses only the Python 3 standard library and has no build step. It is the terminal twin of the three.js page in `ThreeJS/DottedPointCloudWalk/index.html`. Do not add third-party packages, a `requirements.txt`, a packaging setup or a curses dependency unless the project owner explicitly asks.
+PythonDottedPointCloudWalkTerminal is a single Python script, `pointcloud_walk.py`, that draws the point-cloud forest walk in a terminal with 24-bit ANSI colour. It uses only the Python 3 standard library and has no build step. It is the terminal twin of the three.js page in `ThreeJS/ThreeJSDottedPointCloudWalk/index.html`. Do not add third-party packages, a `requirements.txt`, a packaging setup or a curses dependency unless the project owner explicitly asks.
 
 ## Behavior contracts
 
